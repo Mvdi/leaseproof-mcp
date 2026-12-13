@@ -4,6 +4,7 @@ Audit-ready lease accounting for **UK FRS 102 (2026 Section 20)**, **IFRS 16** a
 
 Ask in plain language and get the lease liability, right-of-use asset, full amortisation schedule, journal entries and an Excel workpaper with live formulas, computed to the cent.
 
+- **Free web calculator (no sign-in):** https://leaseproof.pages.dev/#calculator
 - **Server URL:** `https://leaseproof.pages.dev/mcp` (Streamable HTTP)
 - **Auth:** OAuth 2.1 + PKCE with dynamic client registration (your client handles it). `lease_classify` and 3 `lease_calculate` calls a day work without signing in.
 - **Website:** https://leaseproof.pages.dev · [Setup guide](https://leaseproof.pages.dev/docs) · [25 worked examples](https://leaseproof.pages.dev/examples) · [Pricing](https://leaseproof.pages.dev/pricing): 50 free credits, no card · [Privacy](https://leaseproof.pages.dev/privacy) · [Terms](https://leaseproof.pages.dev/terms)
@@ -49,6 +50,24 @@ Create a free account at https://leaseproof.pages.dev/account and send `Authoriz
 | `lease_workpaper_export` | Excel workpaper with live formulas (0 cached values) | 5 credits | OAuth / key |
 
 All tools are annotated `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false` and carry a `title`.
+
+## Pricing: what credits unlock
+
+You start with **50 free credits, no card**. Pay only when you need more; credits never expire and there is no subscription.
+
+| Pack | Price | Credits | Per credit |
+|---|---|---|---|
+| Starter | $9 | 60 | $0.150 |
+| Pro | $29 | 250 | $0.116 |
+| Firm | $79 | 800 | $0.099 |
+
+Credits are charged per tool call (see the Tools table). `lease_classify` is always free; 3 `lease_calculate` calls a day work with no account. A Pro pack covers, for example, 250 calculations, 83 FRS 102 transitions or remeasurements, or 50 Excel workpapers. [Buy credits](https://leaseproof.pages.dev/pricing) · Payments by Polar (merchant of record, handles VAT).
+
+## Listings
+
+[Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=leaseproof) · [Glama](https://glama.ai/mcp/servers/Mvdi/leaseproof-mcp) (browse the tools, check the quality score, test with [MCP Inspector](https://glama.ai/mcp/inspector)) · [Glama connector](https://glama.ai/mcp/connectors/dev.pages.leaseproof/mcp)
+
+[![LeaseProof MCP connector](https://glama.ai/mcp/connectors/dev.pages.leaseproof/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.pages.leaseproof/mcp)
 
 ## Try it
 
