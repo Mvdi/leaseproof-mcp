@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "leaseproof",
+  "version": "1.0.0",
+  "description": "Audit-ready lease accounting for FRS 102 (2026), IFRS 16 and ASC 842: liabilities, right-of-use assets, schedules, journal entries and live-formula Excel workpapers.",
+  "homepage": "https://leaseproof.pages.dev",
+  "license": "MIT",
+  "keywords": [
+    "lease accounting",
+    "IFRS 16",
+    "ASC 842",
+    "FRS 102",
+    "accounting"
+  ]
+}

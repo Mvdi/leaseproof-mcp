@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.pages.leaseproof/mcp",
+  "title": "LeaseProof",
+  "description": "Audit-ready lease accounting for FRS 102 (2026), IFRS 16 and ASC 842, to the cent.",
+  "repository": {
+    "url": "https://github.com/Mvdi/leaseproof-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://leaseproof.pages.dev",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://leaseproof.pages.dev/mcp"
+    }
+  ]
+}

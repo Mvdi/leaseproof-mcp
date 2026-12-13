@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "leaseproof": {
+      "type": "streamable-http",
+      "url": "https://leaseproof.pages.dev/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "authorizationUrl": "https://leaseproof.pages.dev/oauth/authorize",
+            "tokenUrl": "https://leaseproof.pages.dev/oauth/token",
+            "registrationUrl": "https://leaseproof.pages.dev/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
