@@ -1,5 +1,7 @@
 # LeaseProof MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mvdi-leaseproof-mcp-4eca2241/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mvdi-leaseproof-mcp-4eca2241)
+
 Audit-ready lease accounting for **UK FRS 102 (2026 Section 20)**, **IFRS 16** and **ASC 842**, as a remote MCP server for Claude, ChatGPT, Cursor and any MCP client.
 
 Ask in plain language and get the lease liability, right-of-use asset, full amortisation schedule, journal entries and an Excel workpaper with live formulas, computed to the cent.
